@@ -1,0 +1,32 @@
+# AINGurus Backend Dependencies
+# ================================
+
+# Web Framework
+fastapi>=0.108
+uvicorn[standard]>=0.25
+
+# Data Processing
+pandas>=2.0
+numpy>=1.24
+scipy>=1.11
+
+# AI - Google Gemini
+google-generativeai>=0.8
+
+# HTTP Client
+httpx>=0.26
+requests>=2.31
+
+# Data Validation
+pydantic>=2.5
+pydantic-settings>=2.1
+
+# Environment
+python-dotenv>=1.0
+
+# Testing
+pytest>=7.4
+pytest-asyncio>=0.23
+
+# Google Cloud (opsiyonel - deploy asamasinda)
+# google-cloud-bigquery>=3.14
